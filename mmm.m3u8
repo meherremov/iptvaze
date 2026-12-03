@@ -67,3 +67,15 @@ https://mn-nl.mncdn.com/blutv_ulketv2/live.m3u8
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 group-title="Türkiyə",Kral Pop TV (720p)
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+#EXTINF:-1 group-title="Bəlgəsəl",TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Bəlgəsəl",National Geographic (1080p)
+https://saran-live.ercdn.net/natgeohd/index.m3u8
+#EXTINF:-1 group-title="Bəlgəsəl",National Geographic Wild (1080p)
+https://saran-live.ercdn.net/natgeowild/index.m3u8
+#EXTINF:-1 group-title="Bəlgəsəl",DMAX (720p)
+https://dogus.daioncdn.net/dmax/dmax_720p.m3u8
+#EXTINF:-1 group-title="Bəlgəsəl",TLC
+https://dogus.daioncdn.net/tlc/tlc.m3u8
+#EXTINF:-1 group-title="Bəlgəsəl",CGTN Documentary
+https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8
