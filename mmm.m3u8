@@ -1,247 +1,111 @@
-#EXTM3U
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Z5vd3QMG/GIF-20260419-124242-851.gif", AZ HD 7/24
-https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Nf5t5wYV/GIF-20260409-031823-067.gif", AzTv
-http://flussonic.izone.az:80/aztv/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3wvx7Q5T/ITV-Azerbaijan-Logo.png", İctimai TV
-http://flussonic.izone.az:80/ictimaitv/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/7LfmZXmD/dman-TV-logo.png", İdman TV
-http://str.yodacdn.net/idmantele/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/a/af/M%C9%99d%C9%99niyy%C9%99t_TV_loqo.png", Mədəniyyət TV
-http://str.yodacdn.net/medeniyyettele/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/90PchBp3/GIF-20260409-002650-918.gif", ATV
-https://str.yodacdn.net/atv/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/CxTBFmby/GIF-20260408-021130-896.gif", Space TV
-https://str.yodacdn.net/space/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.katv1.az/images/tild3338-3366-4562-a266-373739346130__katv1-logo1000.png", KATV1 AZ
-http://qe7abbli.megatv.fun/iptv/PTW747LBU3TCMM/16042/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png", TV 1
-https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/zXH1T2jd/GIF-20260408-093934-771.gif", Xəzər TV
-http://flussonic.izone.az:80/xezertv/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/9/9a/ARB_Media_Qrup.png", ARB TV
-https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/arb.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Rh0t4bHt/GIF-20260408-180330-448.gif", ARB 24
-http://flussonic.izone.az:80/arb24/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fe/ARB_G%C3%BCn%C9%99%C5%9F_logo.png", ARB Güneş
-http://flussonic.izone.az:80/arbgunesh/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png", TRT çocukᵀᴿ
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KLhBkdx.png", cine 1ᵀᴿ
-https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/9MWGr1rn/In-Shot-20260209-105343609.png", ulduz tv
-https://catcast.ismailturret.workers.dev/ulduz-tv.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iS2BrPX.png", ATV Cinema AZ
-http://qe7abbli.megatv.fun/iptv/PTW747LBU3TCMM/2120/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpQsbxbw/S-hiyy-TV.png", Səhiyyə tv
-http://185.32.44.154/sehiyye/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fKs7Bhx.png", Show plus tv
-https://rtmp.showplus.tv/hls/myshow.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/nVmDPyBw/GIF-20260410-020916-054.gif", Dunya TV HD
-https://stream.ftv.az/live/dunyatv.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/6phBZ04R/GIF-20260408-024219-879.gif", Real TV
-http://str.yodacdn.net/real/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KhRtHJf.png", YANSIMA SİNEMA HDᵀᴿ
-https://azerbaycan.biz-az.workers.dev/ysmtvmedya.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.zerocdn.com/946924681/YANSIMA_TV2.gif", YANSIMA SİNEMA 2 HDᵀᴿ
-https://live20.bozztv.com/akamaissh101/ssh101/teber9/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ydpwRny.png", Gence tv
-https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1ganjatv.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/0/04/CBC_Sport_TV_loqo.png", CBC Sport
-https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/50Yr6P5.png", APA TV
-http://str2.yodacdn.net/apatv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/U3IjbqP.png",  ISVIÇRE TVᵀᴿ
-https://i41.ozelip.com:3269/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xgsAXgV.png", S TV sinema
-https://a8.radyotelekom.com.tr:3179/stream/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jTmp4fC.png", TV36 AZ
-http://cdn-stv.yayin.com.tr/stv/stv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d07HQv94/EL-TV-2020.png", EL TV
-https://live.eltv.az/live/eltv/chunklist_w1920626794.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QW0xBp1.png", kanal 65 cinema
-https://a8.radyotelekom.com.tr:3063/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ZND3n8r.png", kanal 65 komedi
-https://live20.bozztv.com/akamaissh101/ssh101/kanal65komedi/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/yWcGNHj.png", Pati tvᵀᴿ
-http://5.178.103.239:55/d/live/out.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rFWP1V8B/1757188084827.png", Play TVᵀᴿ
-https://ip100.radyotelekomtv.com:3784/stream/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/WKERCaA.png", Boncuk tvᵀᴿ
-http://104.238.23.221/BoncukTV/live/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/QCbpbW00/Gunaz-tv-svg.png", GünAz TV
-https://tv.gunaz.tv/hls/live.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/C5Cr0Zxt/Kanal-35-loqo.png", Kanal 35
-http://str2.yodacdn.net/kanal35/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCPh2BsY/Kanal-S-2022.png", Kanal S
-https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/kanal-s.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HkgvYQ7P/K-p-z-TV-2019.png", Kepez TV
-http://85.132.78.122:8050/dashjs/stream/index.mpd
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SxR28nX0/Qafqaz-TV-2017-h-h.png", Qafqaz TV
-https://str.yodacdn.net/qafkaz/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/z92tSK0.png", KN music box
-https://cdn4.yayin.com.tr/kntv/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wGwDzcL.png", AZ Music HD
-https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4xYGZ7SD/In-Shot-20251113-210612919.png", Sirius
-https://raw.githubusercontent.com/Elvin4K/restream/pro4k/1siriustv.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/VAG8ZQ5.png", SDM TVᵀᴿ
-https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png", MTV Azerbaijan
-http://str.yodacdn.net/mtvaz/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://ntv.az/assets/images/logo.png?v=2", Naxçıvan TV
-http://str.yodacdn.net/ntv/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wjChc8vs/logo-31.png", Deniz posdasıᵀᴿ
-https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pXQ8b7b4/icon.png", Ayaz TV
-https://janya-ayaztv.vgcdn.net/ptnr-Vipo%20TV/title-Ayaz_TV/v1/vglive-sk-934820/AyazTV_1500k.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bWhRqtz.png", İsmayıllı TV
-https://a8.radyotelekom.com.tr:3973/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HsRz4Mfp/In-Shot-20251027-110432000.png", TMB TV
-https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/tmb-azerbaycan.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/m1CQBN5.png", GemAZ HD
-http://live.smartglwiz.workers.dev/?ID=GemAZ_HD
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/w0Km2FQ.png", Live TV
-https://tv.mobyservice.ru/livetv/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/fbQ8nYBC/GIF-20260409-030255-580.gif", Könül TV
-http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/k1DrHMD.png", Könül music
-https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/54Jx3HE.png", AzStar 
-http://live.azstartv.com/azstar/azstar_720p/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://baku.tv/assets/frontend/img/hd-logo.png", Baku TV
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-id="AnewZTV.az",AnewZ TV
+http://svln.li/anewz.m3u8
+#EXTINF:-1 tvg-id="AnewZTV.az",AnewZ TV
+#EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/em/cubesanewz-secure/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="APATV.az",APA TV
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://az.tvstream.az/hls/stream5/stream.m3u8
+#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-id="ARB24.az@HD",ARB 24 HD [Geo-blocked]
+http://185.32.44.154/arb24/index.m3u8
+#EXTINF:-1 tvg-id="ARBGunesh.az@HD",ARB Gunesh [Geo-blocked]
+http://185.118.50.218/arbgunesh/video.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD",Az TV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://az.tvstream.az/hls/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD",Az TV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@SD",Az TV
+https://stream8.cinerama.uz/1455/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="AzTV.az@HD",Az TV HD [Geo-blocked]
+http://185.32.44.154/aztv/index.m3u8
+#EXTINF:-1 tvg-id="AzadTV.az@HD",Azad TV HD
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 tvg-id="AzstarTV.az@HD",Azstar TV
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az",Baku TV
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdhDJN19/GIF-20260411-011034-334.gif", FTV HDᴰᵘⁿʸᵃ
+#EXTINF:-1 tvg-id="BalacanTV.az@SD",Balacan TV
+https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="CBC.az@HD",CBC [Geo-blocked]
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport HD [Geo-blocked]
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+#EXTINF:-1 tvg-id="DigiNetCinema.az@SD",DigiNet Cinema [Geo-blocked]
+https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
+#EXTINF:-1 tvg-id="DunyaTV.az",Dunya TV [Geo-blocked]
+http://185.118.50.218/dunyatv/video.m3u8
+#EXTINF:-1 tvg-id="ELTV.az",EL TV [Not 24/7]
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="FTV.az@SD",FTV
 https://stream.ftv.az/live/ftv.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eKqeMvf.png", Retro TV
-http://146.59.93.251/11452/index.m3u8?token=B0CD410F7837
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hU0AnaL.png", ses tv
+#EXTINF:-1 tvg-id="GunAZTV.az@SD",GunAZ TV
+https://tv.gunaz.tv/hls/live.m3u8
+#EXTINF:-1 tvg-id="IctimaiTV.az",Ictimai TV [Geo-blocked]
+https://live.itv.az/itv.m3u8
+#EXTINF:-1 tvg-id="Kanal65Music.az@SD",Kanal 65 Music
+https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="KanalS.az@SD",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 tvg-id="KapazTV.az",Kapaz TV [Geo-blocked]
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="KNMusicTV.az@SD",KN Music TV (1080p)
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="KNMusicTV.az",KN Music TV
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 tvg-id="KonulTV.az@SD",Konul TV
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="MedeniyyetTV.az",Medeniyyet TV [Geo-blocked]
+http://185.32.44.154/medeniyyet/index.m3u8
+#EXTINF:-1 tvg-id="MusicAzerbaijan.az@SD",Music Azerbaijan
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
+#EXTINF:-1 tvg-id="NowMusicAZ.az@SD",Now Music AZ
+https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="RadioTMBTV.az@HD",Radio TMB TV [Geo-blocked]
+http://185.118.50.218/tmbaz/video.m3u8
+#EXTINF:-1 tvg-id="RealTV.az",Real TV [Geo-blocked]
+http://185.118.50.218/realtv/video.m3u8
+#EXTINF:-1 tvg-id="SesTV.az",Ses TV [Geo-blocked]
 http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r0l5Gba.png", Rihat TV
-https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BjxGLj7.png", Rihat TV music
-https://catcast.ismailturret.workers.dev/rihattv.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MHqx0XHc/GIF-20260503-123644-972.gif",  CARTOON NETWORK HDᵀᴿ
-http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48943
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HWKX9dYw/Alvin-Channel-logo-1.png", Alvin Channel TV
-http://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.catcast.tv/uploads/30092020/banners/39200-5f7458a8148e8.png", Alvin Ovcu TV
-http://catcast.ismailturret.workers.dev/alvinovcu.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.catcast.tv/uploads/26092020/banners/39199-5f6f8f433735d.png", Alvin music Tv
-https://catcast.ismailturret.workers.dev/alvinmusic.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/2yYVPz0L/In-Shot-20260403-220516775.png", Sirius Az film
-https://catcast-tv2.koprulu2.workers.dev/?id=sirius_az_film.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTbbD1CD/GIF-20260419-130951-432.gif", Buğlama tv
-https://raw.githubusercontent.com/BY-KERIMOFF/yeni/refs/heads/main/catcast/by-kerimoff-buglama.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTbbD1CD/GIF-20260419-130951-432.gif", Retro filim
-https://raw.githubusercontent.com/BY-KERIMOFF/by_kerimoff_065/refs/heads/main/catcast/by-kerimoff-azeri-retro-filmle.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTbbD1CD/GIF-20260419-130951-432.gif", Komedixana tv
-https://raw.githubusercontent.com/BY-KERIMOFF/yeni/refs/heads/main/catcast/by-kerimoff-comedyxana.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tTbbD1CD/GIF-20260419-130951-432.gif", AZkomedi tv
-https://raw.githubusercontent.com/BY-KERIMOFF/yeni/refs/heads/main/catcast/by-kerimoff-azcomedy.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VkdXZ2VX/In-Shot-20260216-091910542.png", AZfilim tv
-https://catcast.ismailturret.workers.dev/azfilim.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/946912491/HILAL_1.gif" TV1,HİLAL1
-https://live20.bozztv.com/akamaissh101/ssh101/teber1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/945822855/TEBER_STAR.gif" TV1,TEBER STAR
-https://live20.bozztv.com/akamaissh101/ssh101/teber2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/946451985/CEVIK_TV.gif" TV3,ÇEVİK TV
-https://live20.bozztv.com/akamaissh101/ssh101/teber3/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="" TV13,TEBER CENNET MTV
-https://playlist.fasttvcdn.com/pl/3k4ks1xutgm1fve4w1r6vq/cennetmahallesi/playlist/0.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/945142912/AKTIF_TV.gif" TV2,TEBER AKTİF TV
-https://live20.bozztv.com/akamaissh101/ssh101/teber4/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/934617747/HBB_TV.gif" TV5,HBB TV 
-https://live20.bozztv.com/akamaissh101/ssh101/teber5/playlist.m3u8
-
-#EXTINF:-1 tvg-id="1" tvg-logo="https://cdn.zerocdn.com/945826337/YER_6.gif" TV6,YER 6 
-https://live20.bozztv.com/akamaissh101/ssh101/teber6/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/945822806/TEBER_MEGA.gif" TV7,TEBER MEGA TV
-https://live20.bozztv.com/akamaissh101/ssh101/teber7/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/934619452/TEBER_ON.gif" TV8,TEBER_ON
-https://live20.bozztv.com/akamaissh101/ssh101/teber8/playlist.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/934617766/KRAL_TEBER.png" TV9,TEBER KRAL TV 
-https://catcast.ismailturret.workers.dev/50457.m3u8
-
-#EXTINF:-1 tvg-id="3" tvg-logo="https://cdn.zerocdn.com/945828294/TEBER_FLASH.gif" TV10,TEBER FLASH TV 
-https://live20.bozztv.com/akamaissh101/ssh101/teber10/playlist.m3u8
+#EXTINF:-1 tvg-id="ShirvanTV.az@SD",Shirvan TV
+https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="ShowPlusTV.az",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="SonUmidTV.az@SD",Son Umid TV
+https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az",Space TV
+#EXTVLCOPT:http-referrer=https://tvstream.az/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://az.tvstream.az/hls/stream8/stream.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="TV1.az@SD",TV 1
+https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
+#EXTINF:-1 tvg-id="UlduzMusicAZ.az@SD",Ulduz Music AZ
+https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
+#EXTINF:-1 tvg-id="VilayetTV.az",Vilayet TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+#EXTINF:-1 tvg-id="VostokTV.az@SD",Vostok TV [Geo-blocked]
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD",Xezer TV (1080p)
+https://xezer.tvstream.az/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az",Xezer TV
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
