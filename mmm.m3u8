@@ -79,3 +79,12 @@ https://dogus.daioncdn.net/dmax/dmax_720p.m3u8
 https://dogus.daioncdn.net/tlc/tlc.m3u8
 #EXTINF:-1 group-title="Bəlgəsəl",CGTN Documentary
 https://mn-nl.mncdn.com/dogusdyg_drone/cgtn/playlist.m3u8
+#EXTM3U
+#EXTINF:-1 group-title="Türk Film & Sinema",A2TV (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
+#EXTINF:-1 group-title="Türk Film & Sinema",CNBC-e
+https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
+#EXTINF:-1 group-title="Türk Film & Sinema",GZT (1080p)
+https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
+#EXTINF:-1 group-title="Türk Film & Sinema",TV4 (720p)
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
